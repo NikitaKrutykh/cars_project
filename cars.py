@@ -10,7 +10,7 @@ class Car:
 cars = [Car("Toyota", 2015), Car("BMW", 2020), Car("Suzuki", 2007), Car("Mercedes", 2024)]
 count = 0
 for car in cars:
-    print(f"{car.brand}, {car.year}: {car.age(2026)}")
+    print(f"{car.brand}, лет: {car.year}: {car.age(2026)}")
     if car.age(2026) > 5:
         count = count + 1
 print(count)
