@@ -7,13 +7,16 @@ class Car:
         print(f"{self.brand}, {self.year}")
     def age(self, current_year):
         return current_year - self.year
+    def isold(self, current_year):
+        return self.age(current_year) > 5
+
 cars = [Car("Toyota", 2015), Car("BMW", 2020), Car("Suzuki", 2007), Car("Mercedes", 2024)]
 count = 0
 for car in cars:
-    print(f"{car.brand}, лет: {car.year}: {car.age(2026)}")
-    if car.age(2026) > 5:
+    print(f"{car.brand}, Year: {car.year}, Age: {car.age(2026)}")
+    if car.isold(2026):
         count = count + 1
-print(count)
+print(f"Amount of old cars is: {count}")
 # print(f"{car1.brand}, {car1.year}")
 # print(f"{car2.brand}, {car2.year}")
 # car2.year = 2021
