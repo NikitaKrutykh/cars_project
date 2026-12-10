@@ -1,0 +1,111 @@
+# class Character:
+#     def __init__(self, name, health):
+#         self.name = name 
+#         self.health = health
+
+#     def show_info(self):
+#         print(self.name, self.health)
+
+# class Warrior(Character):
+#     def attack(self):
+#         print(f"{self.name} attacks!")
+
+# class Mage(Character):
+#     def show_info(self):
+#         print(f"{self.name} is a powerful mage!")
+
+#     def __init__(self, name, health, mana):
+#         super().__init__(name, health)
+#         self.mana = mana
+
+#     def show_mana():
+#         print
+# warrior = Warrior("Nikita", 100)
+# warrior.show_info()
+# warrior.attack()
+
+# mage = Mage("Alex", 100, 200)
+# mage.show_info() # this method almos exist in class Character but it uses method from class Mage, it names Method Overriding.
+
+
+
+# class Employee:
+#     def __init__(self, name, salary):
+#         self.name = name
+#         self.salary = salary
+
+# class Developer(Employee):
+#     def __init__(self, name, salary, programming_language):
+#         super().__init__(name, salary)
+#         self.programming_language = programming_language
+# developer = Developer("Nikita", 300000, "Python")
+# print(developer.name)
+# print(developer.salary)
+# print(developer.programming_language)
+
+
+# class Animal:
+#     def __init__(self, name):
+#         self.name = name
+
+#     def speak(self):
+#         print("Some sound")
+
+# class Dog(Animal):
+#     def speak(self):
+#         super().speak()
+#         print("Woof")
+
+# rex = Dog("Rex")
+# rex.speak()
+
+
+# class User:
+#     def __init__(self, username):
+#         self.username = username
+
+#     def show_name(self):
+#         print(self.username)
+
+# class Admin(User):
+#     def __init__(self, username, access_level):
+#         super().__init__(username)
+#         self.access_level = access_level
+
+#     def show_access(self):
+#         print(self.access_level)
+
+# admin = Admin("Nikita", 5)
+
+# admin.show_name()
+# admin.show_access()
+
+
+# class Animal:
+#     def make_sound(self):
+#         print("Some sound")
+
+# class Dog(Animal):
+#     def make_sound(self):
+#         print("Woof!")
+
+# class Cat(Animal):
+#     def make_sound(self):
+#         print("Meow!")
+
+# cat = Cat()
+# cat.make_sound()
+
+
+class Battery:
+    def charge(self):
+        print("Battery charging")
+
+class Phone:
+    def __init__(self)
+    def charge_phone(self):
+        self.battery = battery
+        charge(battery)
+
+phone = Phone()
+phone.charge_phone()
